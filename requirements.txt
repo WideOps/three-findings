@@ -1,0 +1,4 @@
+# Pinned for a stable conference-driven repo. Bump deliberately, not via `main`.
+google-adk>=2.0,<3.0
+google-cloud-bigquery>=3.25
+google-genai>=1.0
